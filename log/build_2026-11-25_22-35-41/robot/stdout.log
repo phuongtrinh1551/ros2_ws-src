@@ -1,0 +1,48 @@
+[  8%] Built target tof_servoing
+[ 17%] Built target tof_servoing2
+[ 26%] Built target challenge_3
+[ 34%] Built target trajectory
+[ 43%] Built target motor_controller
+[ 47%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o[0m
+[ 56%] Built target algo_node
+[ 69%] Built target line_servoing_dual
+[ 78%] Built target final
+[ 91%] Built target line_servoing_front
+[ 95%] [32m[1mLinking CXX executable object_grasping_node[0m
+[100%] Built target object_grasping_node
+-- Install configuration: ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/algo_node
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/algo_node" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/trajectory
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/trajectory" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/motor_controller
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/motor_controller" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/tof_servoing
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/tof_servoing" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_front
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_front" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_dual
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_dual" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/object_grasping_node
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/object_grasping_node" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/tof_servoing2
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/tof_servoing2" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/final
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/final" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/challenge_3
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/challenge_3" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/ament_index/resource_index/package_run_dependencies/robot
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/ament_index/resource_index/parent_prefix_path/robot
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/ament_prefix_path.sh
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/ament_prefix_path.dsv
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/path.sh
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/path.dsv
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.bash
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.sh
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.zsh
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.dsv
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/package.dsv
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/ament_index/resource_index/packages/robot
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/cmake/robotConfig.cmake
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/cmake/robotConfig-version.cmake
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/package.xml

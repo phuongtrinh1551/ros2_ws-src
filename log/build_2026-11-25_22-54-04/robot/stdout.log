@@ -1,0 +1,10 @@
+[ 21%] Built target line_servoing_dual
+[ 21%] Built target trajectory
+[ 30%] Built target algo_node
+[ 39%] Built target challenge_3
+[ 60%] Built target tof_servoing
+[ 60%] Built target line_servoing_front
+[ 69%] Built target final
+[ 78%] Built target motor_controller
+[ 86%] Built target tof_servoing2
+[ 91%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o[0m

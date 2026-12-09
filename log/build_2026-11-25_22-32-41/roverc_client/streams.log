@@ -1,0 +1,37 @@
+[0.655s] Invoking command in '/home/phuong-trinh/ros2_ws/src/rover_client': AMENT_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/phuong-trinh/ros2_ws/src/build/roverc_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/roverc_client build --build-base /home/phuong-trinh/ros2_ws/src/build/roverc_client/build install --record /home/phuong-trinh/ros2_ws/src/build/roverc_client/install.log --single-version-externally-managed install_data
+[0.842s] running egg_info
+[0.842s] creating ../build/roverc_client/roverc_client.egg-info
+[0.856s] writing ../build/roverc_client/roverc_client.egg-info/PKG-INFO
+[0.856s] writing dependency_links to ../build/roverc_client/roverc_client.egg-info/dependency_links.txt
+[0.856s] writing entry points to ../build/roverc_client/roverc_client.egg-info/entry_points.txt
+[0.857s] writing requirements to ../build/roverc_client/roverc_client.egg-info/requires.txt
+[0.857s] writing top-level names to ../build/roverc_client/roverc_client.egg-info/top_level.txt
+[0.857s] writing manifest file '../build/roverc_client/roverc_client.egg-info/SOURCES.txt'
+[0.886s] reading manifest file '../build/roverc_client/roverc_client.egg-info/SOURCES.txt'
+[0.887s] writing manifest file '../build/roverc_client/roverc_client.egg-info/SOURCES.txt'
+[0.887s] running build
+[0.887s] running build_py
+[0.887s] creating /home/phuong-trinh/ros2_ws/src/build/roverc_client/build
+[0.887s] creating /home/phuong-trinh/ros2_ws/src/build/roverc_client/build/lib
+[0.887s] creating /home/phuong-trinh/ros2_ws/src/build/roverc_client/build/lib/roverc_client
+[0.887s] copying roverc_client/client.py -> /home/phuong-trinh/ros2_ws/src/build/roverc_client/build/lib/roverc_client
+[0.887s] copying roverc_client/__init__.py -> /home/phuong-trinh/ros2_ws/src/build/roverc_client/build/lib/roverc_client
+[0.887s] running install
+[0.891s] running install_lib
+[0.906s] creating /home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages/roverc_client
+[0.906s] copying /home/phuong-trinh/ros2_ws/src/build/roverc_client/build/lib/roverc_client/client.py -> /home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages/roverc_client
+[0.906s] copying /home/phuong-trinh/ros2_ws/src/build/roverc_client/build/lib/roverc_client/__init__.py -> /home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages/roverc_client
+[0.907s] byte-compiling /home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages/roverc_client/client.py to client.cpython-312.pyc
+[0.909s] byte-compiling /home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages/roverc_client/__init__.py to __init__.cpython-312.pyc
+[0.909s] running install_data
+[0.910s] creating /home/phuong-trinh/ros2_ws/src/install/roverc_client/share/ament_index
+[0.910s] creating /home/phuong-trinh/ros2_ws/src/install/roverc_client/share/ament_index/resource_index
+[0.910s] creating /home/phuong-trinh/ros2_ws/src/install/roverc_client/share/ament_index/resource_index/packages
+[0.910s] copying resource/roverc_client -> /home/phuong-trinh/ros2_ws/src/install/roverc_client/share/ament_index/resource_index/packages
+[0.910s] copying package.xml -> /home/phuong-trinh/ros2_ws/src/install/roverc_client/share/roverc_client
+[0.910s] running install_egg_info
+[0.925s] Copying ../build/roverc_client/roverc_client.egg-info to /home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages/roverc_client-0.0.0-py3.12.egg-info
+[0.926s] running install_scripts
+[1.027s] Installing client script to /home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/roverc_client
+[1.027s] writing list of installed files to '/home/phuong-trinh/ros2_ws/src/build/roverc_client/install.log'
+[1.060s] Invoked command in '/home/phuong-trinh/ros2_ws/src/rover_client' returned '0': AMENT_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/phuong-trinh/ros2_ws/src/build/roverc_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/roverc_client build --build-base /home/phuong-trinh/ros2_ws/src/build/roverc_client/build install --record /home/phuong-trinh/ros2_ws/src/build/roverc_client/install.log --single-version-externally-managed install_data

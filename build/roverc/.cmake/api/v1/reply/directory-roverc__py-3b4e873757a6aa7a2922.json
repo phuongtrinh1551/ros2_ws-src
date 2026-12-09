@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "roverc__py",
+		"source" : "/home/phuong-trinh/ros2_ws/src/build/roverc/roverc__py"
+	}
+}

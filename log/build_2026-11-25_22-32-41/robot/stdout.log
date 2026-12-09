@@ -1,0 +1,60 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.6 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.1 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found geometry_msgs: 5.3.5 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found roverc: 0.0.0 (/home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake)
+-- Configuring done (0.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/phuong-trinh/ros2_ws/src/build/robot
+[  8%] [32mBuilding CXX object CMakeFiles/tof_servoing.dir/src/tof_servoing.cpp.o[0m
+[  8%] [32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/line_servoing_dual.cpp.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/final.dir/src/final.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/linefollower.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/trajectory.dir/src/trajectory.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/tof_servoing2.dir/src/tof_servoing2.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/algo_node.dir/src/algo_node.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/motor_controller.dir/src/motor_controller.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/line_servoing_front.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/linefollower.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/challenge_3.dir/src/challenge_3.cpp.o[0m
+[ 60%] [32m[1mLinking CXX executable trajectory[0m
+[ 60%] Built target trajectory
+[ 65%] [32m[1mLinking CXX executable algo_node[0m
+[ 69%] [32m[1mLinking CXX executable motor_controller[0m
+[ 69%] Built target algo_node
+[ 69%] Built target motor_controller
+[ 73%] [32m[1mLinking CXX executable tof_servoing[0m
+[ 73%] Built target tof_servoing
+[ 78%] [32m[1mLinking CXX executable tof_servoing2[0m
+[ 78%] Built target tof_servoing2
+[ 82%] [32m[1mLinking CXX executable line_servoing_front[0m
+[ 86%] [32m[1mLinking CXX executable line_servoing_dual[0m
+[ 86%] Built target line_servoing_front
+[ 86%] Built target line_servoing_dual
+[ 91%] [32m[1mLinking CXX executable final[0m
+[ 91%] Built target final
+[ 95%] [32m[1mLinking CXX executable challenge_3[0m
+[ 95%] Built target challenge_3

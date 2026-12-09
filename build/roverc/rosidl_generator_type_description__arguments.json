@@ -1,0 +1,8 @@
+{
+  "package_name": "roverc",
+  "output_dir": "/home/phuong-trinh/ros2_ws/src/build/roverc/rosidl_generator_type_description/roverc",
+  "idl_tuples": [
+    "/home/phuong-trinh/ros2_ws/src/build/roverc/rosidl_adapter/roverc:msg/RGB.idl",
+    "/home/phuong-trinh/ros2_ws/src/build/roverc/rosidl_adapter/roverc:msg/WheelSpeed.idl"
+  ]
+}

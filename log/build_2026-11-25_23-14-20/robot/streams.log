@@ -1,0 +1,43 @@
+[0.009s] Invoking command in '/home/phuong-trinh/ros2_ws/src/build/robot': CMAKE_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/src/install/robot:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/phuong-trinh/ros2_ws/src/install/roverc_client:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/phuong-trinh/ros2_ws/src/build/robot -- -j18 -l18
+[0.057s] [  8%] Built target algo_node
+[0.058s] [ 26%] Built target trajectory
+[0.058s] [ 30%] Built target line_servoing_dual
+[0.061s] [ 43%] Built target line_servoing_front
+[0.063s] [ 52%] Built target tof_servoing2
+[0.063s] [ 69%] Built target challenge_3
+[0.063s] [ 69%] Built target motor_controller
+[0.065s] [ 86%] Built target final
+[0.065s] [ 86%] Built target tof_servoing
+[0.067s] [ 91%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o[0m
+[1.813s] [ 95%] [32m[1mLinking CXX executable object_grasping_node[0m
+[2.009s] [100%] Built target object_grasping_node
+[2.020s] Invoked command in '/home/phuong-trinh/ros2_ws/src/build/robot' returned '0': CMAKE_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/src/install/robot:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/phuong-trinh/ros2_ws/src/install/roverc_client:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/phuong-trinh/ros2_ws/src/build/robot -- -j18 -l18
+[2.021s] Invoking command in '/home/phuong-trinh/ros2_ws/src/build/robot': CMAKE_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/src/install/robot:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/phuong-trinh/ros2_ws/src/install/roverc_client:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/phuong-trinh/ros2_ws/src/build/robot
+[2.026s] -- Install configuration: ""
+[2.026s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/algo_node
+[2.026s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/trajectory
+[2.027s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/motor_controller
+[2.027s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/tof_servoing
+[2.027s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_front
+[2.027s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_dual
+[2.027s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/object_grasping_node
+[2.030s] -- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/object_grasping_node" to ""
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/tof_servoing2
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/final
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/challenge_3
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/ament_index/resource_index/package_run_dependencies/robot
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/ament_index/resource_index/parent_prefix_path/robot
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/ament_prefix_path.sh
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/ament_prefix_path.dsv
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/path.sh
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/path.dsv
+[2.030s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.bash
+[2.031s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.sh
+[2.031s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.zsh
+[2.031s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.dsv
+[2.031s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/package.dsv
+[2.031s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/ament_index/resource_index/packages/robot
+[2.031s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/cmake/robotConfig.cmake
+[2.031s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/cmake/robotConfig-version.cmake
+[2.031s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/package.xml
+[2.032s] Invoked command in '/home/phuong-trinh/ros2_ws/src/build/robot' returned '0': CMAKE_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/src/install/robot:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/phuong-trinh/ros2_ws/src/install/roverc_client:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/phuong-trinh/ros2_ws/src/build/robot

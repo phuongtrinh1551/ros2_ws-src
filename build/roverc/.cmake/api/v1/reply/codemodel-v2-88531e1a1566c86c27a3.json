@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-7b73533ec97da297ecc9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "roverc__py",
+					"jsonFile" : "directory-roverc__py-3b4e873757a6aa7a2922.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/phuong-trinh/ros2_ws/src/build/roverc/roverc__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "roverc",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_roverc_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_roverc_egg-8dd66dcf17bb1e113016.json",
+					"name" : "ament_cmake_python_build_roverc_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_roverc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_roverc-c2ae9523ebc11c4687a2.json",
+					"name" : "ament_cmake_python_copy_roverc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc-eb75ed3da0e8925e2f83.json",
+					"name" : "roverc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__cpp-639522579db685cbbe18.json",
+					"name" : "roverc__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "roverc__py::@094f32209a511da55a2b",
+					"jsonFile" : "target-roverc__py-cd7996b0cc419cd78a01.json",
+					"name" : "roverc__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__rosidl_generator_c-bc8e33819a1100ec5e94.json",
+					"name" : "roverc__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__rosidl_generator_py-82dcad847aba195e8dff.json",
+					"name" : "roverc__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__rosidl_generator_type_description-2047dab1a44c1de87847.json",
+					"name" : "roverc__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__rosidl_typesupport_c-bf2657b38d393db6ae1e.json",
+					"name" : "roverc__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__rosidl_typesupport_cpp-ef581b02e65166fc07f1.json",
+					"name" : "roverc__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__rosidl_typesupport_fastrtps_c-346100212ce417dab910.json",
+					"name" : "roverc__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__rosidl_typesupport_fastrtps_cpp-0a1d7eca99c4d21531a7.json",
+					"name" : "roverc__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__rosidl_typesupport_introspection_c-bb461b0403926698c434.json",
+					"name" : "roverc__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc__rosidl_typesupport_introspection_cpp-e3d23afe0921db55c133.json",
+					"name" : "roverc__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc_s__rosidl_typesupport_c-238a748a9d9371ff6e5e.json",
+					"name" : "roverc_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc_s__rosidl_typesupport_fastrtps_c-412c4cdcd25f0a537b81.json",
+					"name" : "roverc_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc_s__rosidl_typesupport_introspection_c-4653a23962c5f6ccac38.json",
+					"name" : "roverc_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roverc_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roverc_uninstall-c88058effd5a870389bf.json",
+					"name" : "roverc_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-251921f29a2cf9a543f9.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/phuong-trinh/ros2_ws/src/build/roverc",
+		"source" : "/home/phuong-trinh/ros2_ws/src/roverc"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
