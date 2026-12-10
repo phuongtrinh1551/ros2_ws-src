@@ -1,0 +1,32 @@
+[  8%] [32mBuilding CXX object CMakeFiles/algo_node.dir/src/algo_node.cpp.o[0m
+[  8%] [32mBuilding CXX object CMakeFiles/trajectory.dir/src/trajectory.cpp.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/line_servoing_dual.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/tof_servoing.dir/src/tof_servoing.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/tof_servoing2.dir/src/tof_servoing2.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/linefollower.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/challenge_3.dir/src/challenge_3.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/motor_controller.dir/src/motor_controller.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/line_servoing_front.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/linefollower.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/final.dir/src/final.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o[0m
+[ 60%] [32m[1mLinking CXX executable trajectory[0m
+[ 60%] Built target trajectory
+[ 65%] [32m[1mLinking CXX executable algo_node[0m
+[ 65%] Built target algo_node
+[ 69%] [32m[1mLinking CXX executable final[0m
+[ 69%] Built target final
+[ 73%] [32m[1mLinking CXX executable tof_servoing[0m
+[ 78%] [32m[1mLinking CXX executable motor_controller[0m
+[ 82%] [32m[1mLinking CXX executable line_servoing_front[0m
+[ 82%] Built target tof_servoing
+[ 82%] Built target motor_controller
+[ 82%] Built target line_servoing_front
+[ 86%] [32m[1mLinking CXX executable tof_servoing2[0m
+[ 86%] Built target tof_servoing2
+[ 91%] [32m[1mLinking CXX executable line_servoing_dual[0m
+[ 91%] Built target line_servoing_dual
+[ 95%] [32m[1mLinking CXX executable challenge_3[0m
+[ 95%] Built target challenge_3
+[100%] [32m[1mLinking CXX executable object_grasping_node[0m

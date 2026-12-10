@@ -1,0 +1,455 @@
+[0.000000] (-) TimerEvent: {}
+[0.001138] (roverc) JobQueued: {'identifier': 'roverc', 'dependencies': OrderedDict()}
+[0.001210] (robot) JobQueued: {'identifier': 'robot', 'dependencies': OrderedDict({'roverc': '/home/phuong-trinh/ros2_ws/src/install/roverc'})}
+[0.001253] (roverc_client) JobQueued: {'identifier': 'roverc_client', 'dependencies': OrderedDict({'roverc': '/home/phuong-trinh/ros2_ws/src/install/roverc'})}
+[0.001286] (roverc) JobStarted: {'identifier': 'roverc'}
+[0.012154] (roverc) JobProgress: {'identifier': 'roverc', 'progress': 'cmake'}
+[0.014274] (roverc) JobProgress: {'identifier': 'roverc', 'progress': 'build'}
+[0.014389] (roverc) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/phuong-trinh/ros2_ws/src/build/roverc', '--', '-j18', '-l18'], 'cwd': '/home/phuong-trinh/ros2_ws/src/build/roverc', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'EGL_PLATFORM': 'wayland', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'phuong-trinh', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/phuong-trinh/ros2_ws/install/roverc/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', '__ETC_PROFILE_NIX_SOURCED': '1', 'HOME': '/home/phuong-trinh', 'CHROME_DESKTOP': 'com.microsoft.VSCode.desktop', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/phuong-trinh/ros2_ws', 'CAML_LD_LIBRARY_PATH': '/home/phuong-trinh/.opam/insa/lib/stublibs:/home/phuong-trinh/.opam/insa/lib/ocaml/stublibs:/home/phuong-trinh/.opam/insa/lib/ocaml', 'TERM_PROGRAM_VERSION': '1.149.0', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/bin', 'OCAML_TOPLEVEL_PATH': '/home/phuong-trinh/.opam/insa/lib/toplevel', 'NVM_INC': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/include/node', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/com.microsoft.VSCode.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'NIX_PROFILES': '/nix/var/nix/profiles/default /home/phuong-trinh/.nix-profile', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '3390', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'NIX_PATH': 'nixpkgs=/nix/var/nix/profiles/per-user/phuong-trinh/channels/nixpkgs:/nix/var/nix/profiles/per-user/phuong-trinh/channels', 'SYSTEMD_EXEC_PID': '3695', 'BUNDLED_DEBUGPY_PATH': '/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/phuong-trinh/miniconda', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '398873', 'NVM_DIR': '/home/phuong-trinh/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/install', 'NIX_REMOTE': 'daemon', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'phuong-trinh', 'JOURNAL_STREAM': '10:33974', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'phuong-trinh', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'FC_FONTATIONS': '1', 'PATH': '/home/phuong-trinh/.elan/bin:/home/phuong-trinh/.opam/insa/bin:/home/phuong-trinh/.nvm/versions/node/v24.8.0/bin:/home/phuong-trinh/miniconda/condabin:/opt/ros/jazzy/bin:/home/phuong-trinh/.elan/bin:/home/phuong-trinh/.opam/insa/bin:/home/phuong-trinh/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/home/phuong-trinh/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/phuong-trinh/.dotnet/tools:/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/phuong-trinh/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim', 'SESSION_MANAGER': 'local/phuong-trinh-Precision-3591:@/tmp/.ICE-unix/3636,unix/phuong-trinh-Precision-3591:/tmp/.ICE-unix/3636', 'INVOCATION_ID': 'a27a56fe433d4a3cbc9937c62c2df0c5', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-946534cd64c88260.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/phuong-trinh/.config/Code/User/workspaceStorage/1376bbbb3fb64ad4ef62aed54890e502/ms-python.python/pythonrc.py', 'DOTNET_BUNDLE_EXTRACT_BASE_DIR': '/home/phuong-trinh/.cache/dotnet_bundle_extract', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.LE70Z3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-a19d6362d9.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/install/roverc_client:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/phuong-trinh/miniconda/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NIX_SSL_CERT_FILE': '/etc/ssl/certs/ca-certificates.crt', 'OPAM_SWITCH_PREFIX': '/home/phuong-trinh/.opam/insa', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/phuong-trinh/miniconda/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/phuong-trinh/ros2_ws/src/build/roverc', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': 'd3afa36d1ff16f42d397cf3368099277', 'CONDA_EXE': '/home/phuong-trinh/miniconda/bin/conda', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/phuong-trinh/.nix-profile/share:/nix/var/nix/profiles/default/share', 'PYTHONPATH': '/home/phuong-trinh/ros2_ws/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/share/man::/home/phuong-trinh/.opam/insa/man:/home/phuong-trinh/.opam/insa/man', 'CMAKE_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy'}), 'shell': False}
+[0.099937] (-) TimerEvent: {}
+[0.104122] (roverc) StdoutLine: {'line': b'[  2%] Built target roverc__rosidl_generator_type_description\n'}
+[0.119175] (roverc) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_roverc\n'}
+[0.131009] (roverc) StdoutLine: {'line': b'[  4%] Built target roverc__cpp\n'}
+[0.143996] (roverc) StdoutLine: {'line': b'[ 22%] Built target roverc__rosidl_generator_c\n'}
+[0.172924] (roverc) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/roverc/msg/rgb__type_support.cpp.o\x1b[0m\n'}
+[0.173206] (roverc) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/roverc/msg/detail/wheel_speed__type_support.cpp.o\x1b[0m\n'}
+[0.174328] (roverc) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/roverc/msg/wheel_speed__type_support.cpp.o\x1b[0m\n'}
+[0.174535] (roverc) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/roverc/msg/detail/rgb__type_support.cpp.o\x1b[0m\n'}
+[0.175616] (roverc) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/roverc/msg/detail/dds_fastrtps/rgb__type_support.cpp.o\x1b[0m\n'}
+[0.175836] (roverc) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/roverc/msg/detail/dds_fastrtps/wheel_speed__type_support.cpp.o\x1b[0m\n'}
+[0.176900] (roverc) StdoutLine: {'line': b'[ 45%] Built target roverc__rosidl_typesupport_c\n'}
+[0.178892] (roverc) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/roverc/msg/detail/rgb__type_support_c.cpp.o\x1b[0m\n'}
+[0.180131] (roverc) StdoutLine: {'line': b'[ 56%] Built target roverc__rosidl_typesupport_introspection_c\n'}
+[0.188380] (roverc) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/roverc/msg/detail/wheel_speed__type_support_c.cpp.o\x1b[0m\n'}
+[0.200145] (-) TimerEvent: {}
+[0.302517] (-) TimerEvent: {}
+[0.403061] (-) TimerEvent: {}
+[0.503983] (-) TimerEvent: {}
+[0.576562] (roverc) StdoutLine: {'line': b'running egg_info\n'}
+[0.604113] (-) TimerEvent: {}
+[0.607106] (roverc) StdoutLine: {'line': b'writing roverc.egg-info/PKG-INFO\n'}
+[0.607611] (roverc) StdoutLine: {'line': b'writing dependency_links to roverc.egg-info/dependency_links.txt\n'}
+[0.607843] (roverc) StdoutLine: {'line': b'writing top-level names to roverc.egg-info/top_level.txt\n'}
+[0.678361] (roverc) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libroverc__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[0.698070] (roverc) StdoutLine: {'line': b"reading manifest file 'roverc.egg-info/SOURCES.txt'\n"}
+[0.699120] (roverc) StdoutLine: {'line': b"writing manifest file 'roverc.egg-info/SOURCES.txt'\n"}
+[0.704225] (-) TimerEvent: {}
+[0.722344] (roverc) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX shared library libroverc__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[0.722767] (roverc) StdoutLine: {'line': b'[ 65%] Built target roverc__rosidl_typesupport_introspection_cpp\n'}
+[0.765851] (roverc) StdoutLine: {'line': b'[ 68%] Built target roverc__rosidl_typesupport_cpp\n'}
+[0.773993] (roverc) StdoutLine: {'line': b'[ 68%] Built target ament_cmake_python_build_roverc_egg\n'}
+[0.804434] (-) TimerEvent: {}
+[0.844672] (roverc) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libroverc__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[0.860226] (roverc) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libroverc__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[0.904598] (-) TimerEvent: {}
+[0.927198] (roverc) StdoutLine: {'line': b'[ 75%] Built target roverc__rosidl_typesupport_fastrtps_cpp\n'}
+[0.934009] (roverc) StdoutLine: {'line': b'[ 77%] Built target roverc__rosidl_typesupport_fastrtps_c\n'}
+[0.964219] (roverc) StdoutLine: {'line': b'[ 77%] Built target roverc\n'}
+[1.004336] (roverc) StdoutLine: {'line': b'[ 79%] Built target roverc__py\n'}
+[1.004827] (-) TimerEvent: {}
+[1.039362] (roverc) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/roverc__rosidl_generator_py.dir/rosidl_generator_py/roverc/msg/_rgb_s.c.o\x1b[0m\n'}
+[1.041648] (roverc) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/roverc__rosidl_generator_py.dir/rosidl_generator_py/roverc/msg/_wheel_speed_s.c.o\x1b[0m\n'}
+[1.105031] (-) TimerEvent: {}
+[1.168252] (roverc) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking C shared library libroverc__rosidl_generator_py.so\x1b[0m\n'}
+[1.205210] (-) TimerEvent: {}
+[1.229822] (roverc) StdoutLine: {'line': b'[ 86%] Built target roverc__rosidl_generator_py\n'}
+[1.262376] (roverc) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/roverc_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/roverc/_roverc_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[1.262847] (roverc) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/roverc_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/roverc/_roverc_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[1.264125] (roverc) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/roverc_s__rosidl_typesupport_c.dir/rosidl_generator_py/roverc/_roverc_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[1.305390] (-) TimerEvent: {}
+[1.378315] (roverc) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/roverc/roverc_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[1.378747] (roverc) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/roverc/roverc_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[1.380121] (roverc) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/roverc/roverc_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[1.405553] (-) TimerEvent: {}
+[1.422902] (roverc) StdoutLine: {'line': b'[100%] Built target roverc_s__rosidl_typesupport_fastrtps_c\n'}
+[1.423346] (roverc) StdoutLine: {'line': b'[100%] Built target roverc_s__rosidl_typesupport_c\n'}
+[1.423574] (roverc) StdoutLine: {'line': b'[100%] Built target roverc_s__rosidl_typesupport_introspection_c\n'}
+[1.441727] (roverc) CommandEnded: {'returncode': 0}
+[1.442885] (roverc) JobProgress: {'identifier': 'roverc', 'progress': 'install'}
+[1.455874] (roverc) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/phuong-trinh/ros2_ws/src/build/roverc'], 'cwd': '/home/phuong-trinh/ros2_ws/src/build/roverc', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'EGL_PLATFORM': 'wayland', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'phuong-trinh', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/phuong-trinh/ros2_ws/install/roverc/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', '__ETC_PROFILE_NIX_SOURCED': '1', 'HOME': '/home/phuong-trinh', 'CHROME_DESKTOP': 'com.microsoft.VSCode.desktop', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/phuong-trinh/ros2_ws', 'CAML_LD_LIBRARY_PATH': '/home/phuong-trinh/.opam/insa/lib/stublibs:/home/phuong-trinh/.opam/insa/lib/ocaml/stublibs:/home/phuong-trinh/.opam/insa/lib/ocaml', 'TERM_PROGRAM_VERSION': '1.149.0', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/bin', 'OCAML_TOPLEVEL_PATH': '/home/phuong-trinh/.opam/insa/lib/toplevel', 'NVM_INC': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/include/node', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/com.microsoft.VSCode.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'NIX_PROFILES': '/nix/var/nix/profiles/default /home/phuong-trinh/.nix-profile', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '3390', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'NIX_PATH': 'nixpkgs=/nix/var/nix/profiles/per-user/phuong-trinh/channels/nixpkgs:/nix/var/nix/profiles/per-user/phuong-trinh/channels', 'SYSTEMD_EXEC_PID': '3695', 'BUNDLED_DEBUGPY_PATH': '/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/phuong-trinh/miniconda', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '398873', 'NVM_DIR': '/home/phuong-trinh/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/install', 'NIX_REMOTE': 'daemon', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'phuong-trinh', 'JOURNAL_STREAM': '10:33974', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'phuong-trinh', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'FC_FONTATIONS': '1', 'PATH': '/home/phuong-trinh/.elan/bin:/home/phuong-trinh/.opam/insa/bin:/home/phuong-trinh/.nvm/versions/node/v24.8.0/bin:/home/phuong-trinh/miniconda/condabin:/opt/ros/jazzy/bin:/home/phuong-trinh/.elan/bin:/home/phuong-trinh/.opam/insa/bin:/home/phuong-trinh/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/home/phuong-trinh/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/phuong-trinh/.dotnet/tools:/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/phuong-trinh/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim', 'SESSION_MANAGER': 'local/phuong-trinh-Precision-3591:@/tmp/.ICE-unix/3636,unix/phuong-trinh-Precision-3591:/tmp/.ICE-unix/3636', 'INVOCATION_ID': 'a27a56fe433d4a3cbc9937c62c2df0c5', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-946534cd64c88260.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/phuong-trinh/.config/Code/User/workspaceStorage/1376bbbb3fb64ad4ef62aed54890e502/ms-python.python/pythonrc.py', 'DOTNET_BUNDLE_EXTRACT_BASE_DIR': '/home/phuong-trinh/.cache/dotnet_bundle_extract', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.LE70Z3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-a19d6362d9.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/install/roverc_client:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/phuong-trinh/miniconda/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NIX_SSL_CERT_FILE': '/etc/ssl/certs/ca-certificates.crt', 'OPAM_SWITCH_PREFIX': '/home/phuong-trinh/.opam/insa', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/phuong-trinh/miniconda/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/phuong-trinh/ros2_ws/src/build/roverc', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': 'd3afa36d1ff16f42d397cf3368099277', 'CONDA_EXE': '/home/phuong-trinh/miniconda/bin/conda', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/phuong-trinh/.nix-profile/share:/nix/var/nix/profiles/default/share', 'PYTHONPATH': '/home/phuong-trinh/ros2_ws/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/share/man::/home/phuong-trinh/.opam/insa/man:/home/phuong-trinh/.opam/insa/man', 'CMAKE_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy'}), 'shell': False}
+[1.467778] (roverc) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.468174] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/ament_index/resource_index/rosidl_interfaces/roverc\n'}
+[1.468394] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/RGB.json\n'}
+[1.468535] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/WheelSpeed.json\n'}
+[1.468646] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc\n'}
+[1.468817] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg\n'}
+[1.468923] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_generator_c__visibility_control.h\n'}
+[1.469042] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail\n'}
+[1.469140] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__struct.h\n'}
+[1.469240] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__functions.h\n'}
+[1.469339] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.h\n'}
+[1.469479] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.h\n'}
+[1.469605] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.c\n'}
+[1.469716] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__description.c\n'}
+[1.469828] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.c\n'}
+[1.469926] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__functions.h\n'}
+[1.470033] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__functions.c\n'}
+[1.470128] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__functions.c\n'}
+[1.470283] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__description.c\n'}
+[1.470467] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__struct.h\n'}
+[1.470605] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rgb.h\n'}
+[1.470728] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/wheel_speed.h\n'}
+[1.470843] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/library_path.sh\n'}
+[1.470941] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/library_path.dsv\n'}
+[1.471038] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_generator_c.so\n'}
+[1.471131] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc\n'}
+[1.471287] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg\n'}
+[1.471453] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail\n'}
+[1.471522] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__rosidl_typesupport_fastrtps_c.h\n'}
+[1.471627] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__rosidl_typesupport_fastrtps_c.h\n'}
+[1.471721] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[1.471833] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_fastrtps_c.so\n'}
+[1.471902] (roverc) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[1.471973] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc\n'}
+[1.472102] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg\n'}
+[1.472187] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail\n'}
+[1.472281] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__rosidl_typesupport_introspection_c.h\n'}
+[1.472437] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.c\n'}
+[1.472537] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.c\n'}
+[1.472604] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__rosidl_typesupport_introspection_c.h\n'}
+[1.472690] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[1.472758] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_introspection_c.so\n'}
+[1.472861] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_c.so\n'}
+[1.472958] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc\n'}
+[1.473027] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg\n'}
+[1.473091] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[1.473153] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail\n'}
+[1.473222] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__builder.hpp\n'}
+[1.473312] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__traits.hpp\n'}
+[1.473379] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.hpp\n'}
+[1.473451] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.hpp\n'}
+[1.473514] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__struct.hpp\n'}
+[1.473602] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__traits.hpp\n'}
+[1.473745] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__builder.hpp\n'}
+[1.473832] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__struct.hpp\n'}
+[1.473904] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/wheel_speed.hpp\n'}
+[1.473968] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rgb.hpp\n'}
+[1.474025] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc\n'}
+[1.474084] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg\n'}
+[1.474141] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail\n'}
+[1.474207] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.474269] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/dds_fastrtps\n'}
+[1.474353] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.474439] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[1.474520] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_fastrtps_cpp.so\n'}
+[1.474579] (roverc) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[1.474637] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc\n'}
+[1.474694] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg\n'}
+[1.474759] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail\n'}
+[1.474857] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.cpp\n'}
+[1.474920] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.475011] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.475109] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.cpp\n'}
+[1.475206] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_introspection_cpp.so\n'}
+[1.475274] (roverc) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[1.475357] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_cpp.so\n'}
+[1.475460] (roverc) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_cpp.so" to ""\n'}
+[1.475526] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/pythonpath.sh\n'}
+[1.475592] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/pythonpath.dsv\n'}
+[1.475695] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info\n'}
+[1.475804] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[1.475880] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[1.475954] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[1.476055] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[1.476147] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc\n'}
+[1.476210] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_fastrtps_c.so\n'}
+[1.476315] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/_roverc_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[1.476388] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg\n'}
+[1.476479] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/__init__.py\n'}
+[1.476545] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/_wheel_speed.py\n'}
+[1.476610] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/_rgb.py\n'}
+[1.476673] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/_wheel_speed_s.c\n'}
+[1.476738] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/_rgb_s.c\n'}
+[1.476804] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/__init__.py\n'}
+[1.476889] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/_roverc_s.ep.rosidl_typesupport_c.c\n'}
+[1.476950] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/_roverc_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[1.477011] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_introspection_c.so\n'}
+[1.477076] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_c.so\n'}
+[1.505670] (-) TimerEvent: {}
+[1.528798] (roverc) StdoutLine: {'line': b"Listing '/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc'...\n"}
+[1.529165] (roverc) StdoutLine: {'line': b"Listing '/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg'...\n"}
+[1.535466] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_fastrtps_c.so\n'}
+[1.535951] (roverc) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[1.536374] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_introspection_c.so\n'}
+[1.536691] (roverc) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[1.537123] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_c.so\n'}
+[1.537339] (roverc) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_c.so" to ""\n'}
+[1.537511] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_generator_py.so\n'}
+[1.537893] (roverc) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_generator_py.so" to ""\n'}
+[1.538244] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/RGB.idl\n'}
+[1.538501] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/WheelSpeed.idl\n'}
+[1.538673] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/RGB.msg\n'}
+[1.538833] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/WheelSpeed.msg\n'}
+[1.539012] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/ament_index/resource_index/package_run_dependencies/roverc\n'}
+[1.539188] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/ament_index/resource_index/parent_prefix_path/roverc\n'}
+[1.539353] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/ament_prefix_path.sh\n'}
+[1.539512] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/ament_prefix_path.dsv\n'}
+[1.539675] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/path.sh\n'}
+[1.539829] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/path.dsv\n'}
+[1.540029] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/local_setup.bash\n'}
+[1.540193] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/local_setup.sh\n'}
+[1.540382] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/local_setup.zsh\n'}
+[1.540547] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/local_setup.dsv\n'}
+[1.540744] (roverc) StdoutLine: {'line': b'-- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/package.dsv\n'}
+[1.540956] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/ament_index/resource_index/packages/roverc\n'}
+[1.541105] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_cExport.cmake\n'}
+[1.541206] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_cExport-noconfig.cmake\n'}
+[1.541275] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[1.541359] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[1.541470] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_introspection_cExport.cmake\n'}
+[1.541703] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[1.541789] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_cExport.cmake\n'}
+[1.541907] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[1.541993] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_cppExport.cmake\n'}
+[1.542076] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[1.542146] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[1.542223] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[1.542310] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[1.542383] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_cppExport.cmake\n'}
+[1.542481] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[1.542563] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_pyExport.cmake\n'}
+[1.542652] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_pyExport-noconfig.cmake\n'}
+[1.542761] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rosidl_cmake-extras.cmake\n'}
+[1.542849] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.542961] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.543043] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[1.543135] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[1.543214] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.543291] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[1.543368] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rovercConfig.cmake\n'}
+[1.543450] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rovercConfig-version.cmake\n'}
+[1.543514] (roverc) StdoutLine: {'line': b'-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/package.xml\n'}
+[1.545290] (roverc) CommandEnded: {'returncode': 0}
+[1.568939] (roverc) JobEnded: {'identifier': 'roverc', 'rc': 0}
+[1.569687] (robot) JobStarted: {'identifier': 'robot'}
+[1.574773] (roverc_client) JobStarted: {'identifier': 'roverc_client'}
+[1.581265] (robot) JobProgress: {'identifier': 'robot', 'progress': 'cmake'}
+[1.582075] (robot) JobProgress: {'identifier': 'robot', 'progress': 'build'}
+[1.582132] (robot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/phuong-trinh/ros2_ws/src/build/robot', '--', '-j18', '-l18'], 'cwd': '/home/phuong-trinh/ros2_ws/src/build/robot', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'EGL_PLATFORM': 'wayland', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'phuong-trinh', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/phuong-trinh/ros2_ws/src/install/roverc/lib:/home/phuong-trinh/ros2_ws/install/roverc/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', '__ETC_PROFILE_NIX_SOURCED': '1', 'HOME': '/home/phuong-trinh', 'CHROME_DESKTOP': 'com.microsoft.VSCode.desktop', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/phuong-trinh/ros2_ws', 'CAML_LD_LIBRARY_PATH': '/home/phuong-trinh/.opam/insa/lib/stublibs:/home/phuong-trinh/.opam/insa/lib/ocaml/stublibs:/home/phuong-trinh/.opam/insa/lib/ocaml', 'TERM_PROGRAM_VERSION': '1.149.0', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/bin', 'OCAML_TOPLEVEL_PATH': '/home/phuong-trinh/.opam/insa/lib/toplevel', 'NVM_INC': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/include/node', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/com.microsoft.VSCode.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'NIX_PROFILES': '/nix/var/nix/profiles/default /home/phuong-trinh/.nix-profile', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '3390', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'NIX_PATH': 'nixpkgs=/nix/var/nix/profiles/per-user/phuong-trinh/channels/nixpkgs:/nix/var/nix/profiles/per-user/phuong-trinh/channels', 'SYSTEMD_EXEC_PID': '3695', 'BUNDLED_DEBUGPY_PATH': '/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/phuong-trinh/miniconda', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '398873', 'NVM_DIR': '/home/phuong-trinh/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/install', 'NIX_REMOTE': 'daemon', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'phuong-trinh', 'JOURNAL_STREAM': '10:33974', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'phuong-trinh', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'FC_FONTATIONS': '1', 'PATH': '/home/phuong-trinh/.elan/bin:/home/phuong-trinh/.opam/insa/bin:/home/phuong-trinh/.nvm/versions/node/v24.8.0/bin:/home/phuong-trinh/miniconda/condabin:/opt/ros/jazzy/bin:/home/phuong-trinh/.elan/bin:/home/phuong-trinh/.opam/insa/bin:/home/phuong-trinh/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/home/phuong-trinh/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/phuong-trinh/.dotnet/tools:/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/phuong-trinh/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim', 'SESSION_MANAGER': 'local/phuong-trinh-Precision-3591:@/tmp/.ICE-unix/3636,unix/phuong-trinh-Precision-3591:/tmp/.ICE-unix/3636', 'INVOCATION_ID': 'a27a56fe433d4a3cbc9937c62c2df0c5', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-946534cd64c88260.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/phuong-trinh/.config/Code/User/workspaceStorage/1376bbbb3fb64ad4ef62aed54890e502/ms-python.python/pythonrc.py', 'DOTNET_BUNDLE_EXTRACT_BASE_DIR': '/home/phuong-trinh/.cache/dotnet_bundle_extract', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.LE70Z3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-a19d6362d9.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/install/roverc_client:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/phuong-trinh/miniconda/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NIX_SSL_CERT_FILE': '/etc/ssl/certs/ca-certificates.crt', 'OPAM_SWITCH_PREFIX': '/home/phuong-trinh/.opam/insa', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/phuong-trinh/miniconda/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/phuong-trinh/ros2_ws/src/build/robot', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': 'd3afa36d1ff16f42d397cf3368099277', 'CONDA_EXE': '/home/phuong-trinh/miniconda/bin/conda', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/phuong-trinh/.nix-profile/share:/nix/var/nix/profiles/default/share', 'PYTHONPATH': '/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/share/man::/home/phuong-trinh/.opam/insa/man:/home/phuong-trinh/.opam/insa/man', 'CMAKE_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy'}), 'shell': False}
+[1.605783] (-) TimerEvent: {}
+[1.664591] (robot) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/algo_node.dir/src/algo_node.cpp.o\x1b[0m\n'}
+[1.664881] (robot) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/trajectory.dir/src/trajectory.cpp.o\x1b[0m\n'}
+[1.667564] (robot) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/line_servoing_dual.cpp.o\x1b[0m\n'}
+[1.667928] (robot) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/tof_servoing.dir/src/tof_servoing.cpp.o\x1b[0m\n'}
+[1.668115] (robot) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/tof_servoing2.dir/src/tof_servoing2.cpp.o\x1b[0m\n'}
+[1.668263] (robot) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/linefollower.cpp.o\x1b[0m\n'}
+[1.668467] (robot) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/challenge_3.dir/src/challenge_3.cpp.o\x1b[0m\n'}
+[1.671280] (robot) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/motor_controller.dir/src/motor_controller.cpp.o\x1b[0m\n'}
+[1.673396] (robot) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/line_servoing_front.cpp.o\x1b[0m\n'}
+[1.673732] (robot) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/linefollower.cpp.o\x1b[0m\n'}
+[1.675000] (robot) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o\x1b[0m\n'}
+[1.677248] (robot) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/final.dir/src/final.cpp.o\x1b[0m\n'}
+[1.695352] (robot) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o\x1b[0m\n'}
+[1.705940] (-) TimerEvent: {}
+[1.806408] (-) TimerEvent: {}
+[1.906860] (-) TimerEvent: {}
+[2.007336] (-) TimerEvent: {}
+[2.107835] (-) TimerEvent: {}
+[2.208277] (-) TimerEvent: {}
+[2.308712] (-) TimerEvent: {}
+[2.409162] (-) TimerEvent: {}
+[2.509811] (-) TimerEvent: {}
+[2.610270] (-) TimerEvent: {}
+[2.710731] (-) TimerEvent: {}
+[2.811216] (-) TimerEvent: {}
+[2.846189] (roverc_client) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/roverc_client', 'build', '--build-base', '/home/phuong-trinh/ros2_ws/src/build/roverc_client/build', 'install', '--record', '/home/phuong-trinh/ros2_ws/src/build/roverc_client/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/phuong-trinh/ros2_ws/src/rover_client', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'EGL_PLATFORM': 'wayland', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'phuong-trinh', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/phuong-trinh/ros2_ws/src/install/roverc/lib:/home/phuong-trinh/ros2_ws/install/roverc/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', '__ETC_PROFILE_NIX_SOURCED': '1', 'HOME': '/home/phuong-trinh', 'CHROME_DESKTOP': 'com.microsoft.VSCode.desktop', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/phuong-trinh/ros2_ws', 'CAML_LD_LIBRARY_PATH': '/home/phuong-trinh/.opam/insa/lib/stublibs:/home/phuong-trinh/.opam/insa/lib/ocaml/stublibs:/home/phuong-trinh/.opam/insa/lib/ocaml', 'TERM_PROGRAM_VERSION': '1.149.0', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/bin', 'OCAML_TOPLEVEL_PATH': '/home/phuong-trinh/.opam/insa/lib/toplevel', 'NVM_INC': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/include/node', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/com.microsoft.VSCode.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'NIX_PROFILES': '/nix/var/nix/profiles/default /home/phuong-trinh/.nix-profile', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '3390', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'NIX_PATH': 'nixpkgs=/nix/var/nix/profiles/per-user/phuong-trinh/channels/nixpkgs:/nix/var/nix/profiles/per-user/phuong-trinh/channels', 'SYSTEMD_EXEC_PID': '3695', 'BUNDLED_DEBUGPY_PATH': '/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/phuong-trinh/miniconda', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '398873', 'NVM_DIR': '/home/phuong-trinh/.nvm', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/install', 'NIX_REMOTE': 'daemon', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'phuong-trinh', 'JOURNAL_STREAM': '10:33974', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'phuong-trinh', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'FC_FONTATIONS': '1', 'PATH': '/home/phuong-trinh/.elan/bin:/home/phuong-trinh/.opam/insa/bin:/home/phuong-trinh/.nvm/versions/node/v24.8.0/bin:/home/phuong-trinh/miniconda/condabin:/opt/ros/jazzy/bin:/home/phuong-trinh/.elan/bin:/home/phuong-trinh/.opam/insa/bin:/home/phuong-trinh/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/home/phuong-trinh/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/phuong-trinh/.dotnet/tools:/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/phuong-trinh/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim', 'SESSION_MANAGER': 'local/phuong-trinh-Precision-3591:@/tmp/.ICE-unix/3636,unix/phuong-trinh-Precision-3591:/tmp/.ICE-unix/3636', 'INVOCATION_ID': 'a27a56fe433d4a3cbc9937c62c2df0c5', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/phuong-trinh/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-946534cd64c88260.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/phuong-trinh/.config/Code/User/workspaceStorage/1376bbbb3fb64ad4ef62aed54890e502/ms-python.python/pythonrc.py', 'DOTNET_BUNDLE_EXTRACT_BASE_DIR': '/home/phuong-trinh/.cache/dotnet_bundle_extract', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.LE70Z3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-a19d6362d9.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/install/roverc_client:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/phuong-trinh/miniconda/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NIX_SSL_CERT_FILE': '/etc/ssl/certs/ca-certificates.crt', 'OPAM_SWITCH_PREFIX': '/home/phuong-trinh/.opam/insa', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/phuong-trinh/miniconda/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/phuong-trinh/ros2_ws/src/build/roverc_client', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': 'd3afa36d1ff16f42d397cf3368099277', 'CONDA_EXE': '/home/phuong-trinh/miniconda/bin/conda', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop:/home/phuong-trinh/.nix-profile/share:/nix/var/nix/profiles/default/share', 'PYTHONPATH': '/home/phuong-trinh/ros2_ws/src/build/roverc_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc_client/lib/python3.12/site-packages:/home/phuong-trinh/ros2_ws/install/roverc/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': '/home/phuong-trinh/.nvm/versions/node/v24.8.0/share/man::/home/phuong-trinh/.opam/insa/man:/home/phuong-trinh/.opam/insa/man', 'CMAKE_PREFIX_PATH': '/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[2.911358] (-) TimerEvent: {}
+[3.011810] (-) TimerEvent: {}
+[3.112142] (-) TimerEvent: {}
+[3.182165] (roverc_client) StdoutLine: {'line': b'running egg_info\n'}
+[3.199759] (roverc_client) StdoutLine: {'line': b'writing ../build/roverc_client/roverc_client.egg-info/PKG-INFO\n'}
+[3.200050] (roverc_client) StdoutLine: {'line': b'writing dependency_links to ../build/roverc_client/roverc_client.egg-info/dependency_links.txt\n'}
+[3.200221] (roverc_client) StdoutLine: {'line': b'writing entry points to ../build/roverc_client/roverc_client.egg-info/entry_points.txt\n'}
+[3.200397] (roverc_client) StdoutLine: {'line': b'writing requirements to ../build/roverc_client/roverc_client.egg-info/requires.txt\n'}
+[3.200504] (roverc_client) StdoutLine: {'line': b'writing top-level names to ../build/roverc_client/roverc_client.egg-info/top_level.txt\n'}
+[3.212254] (-) TimerEvent: {}
+[3.234088] (roverc_client) StdoutLine: {'line': b"reading manifest file '../build/roverc_client/roverc_client.egg-info/SOURCES.txt'\n"}
+[3.234613] (roverc_client) StdoutLine: {'line': b"writing manifest file '../build/roverc_client/roverc_client.egg-info/SOURCES.txt'\n"}
+[3.234836] (roverc_client) StdoutLine: {'line': b'running build\n'}
+[3.234974] (roverc_client) StdoutLine: {'line': b'running build_py\n'}
+[3.235146] (roverc_client) StdoutLine: {'line': b'running install\n'}
+[3.239540] (roverc_client) StdoutLine: {'line': b'running install_lib\n'}
+[3.255524] (roverc_client) StdoutLine: {'line': b'running install_data\n'}
+[3.255886] (roverc_client) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.272612] (roverc_client) StdoutLine: {'line': b"removing '/home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages/roverc_client-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[3.272837] (roverc_client) StdoutLine: {'line': b'Copying ../build/roverc_client/roverc_client.egg-info to /home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/python3.12/site-packages/roverc_client-0.0.0-py3.12.egg-info\n'}
+[3.273503] (roverc_client) StdoutLine: {'line': b'running install_scripts\n'}
+[3.312361] (-) TimerEvent: {}
+[3.378481] (roverc_client) StdoutLine: {'line': b'Installing client script to /home/phuong-trinh/ros2_ws/src/install/roverc_client/lib/roverc_client\n'}
+[3.378872] (roverc_client) StdoutLine: {'line': b"writing list of installed files to '/home/phuong-trinh/ros2_ws/src/build/roverc_client/install.log'\n"}
+[3.403344] (roverc_client) CommandEnded: {'returncode': 0}
+[3.408775] (roverc_client) JobEnded: {'identifier': 'roverc_client', 'rc': 0}
+[3.412486] (-) TimerEvent: {}
+[3.512799] (-) TimerEvent: {}
+[3.613162] (-) TimerEvent: {}
+[3.713515] (-) TimerEvent: {}
+[3.813863] (-) TimerEvent: {}
+[3.914215] (-) TimerEvent: {}
+[4.014583] (-) TimerEvent: {}
+[4.114947] (-) TimerEvent: {}
+[4.215316] (-) TimerEvent: {}
+[4.316505] (-) TimerEvent: {}
+[4.416875] (-) TimerEvent: {}
+[4.517520] (-) TimerEvent: {}
+[4.617957] (-) TimerEvent: {}
+[4.718477] (-) TimerEvent: {}
+[4.818859] (-) TimerEvent: {}
+[4.919235] (-) TimerEvent: {}
+[5.019635] (-) TimerEvent: {}
+[5.119994] (-) TimerEvent: {}
+[5.220361] (-) TimerEvent: {}
+[5.320739] (-) TimerEvent: {}
+[5.421114] (-) TimerEvent: {}
+[5.521487] (-) TimerEvent: {}
+[5.621854] (-) TimerEvent: {}
+[5.722222] (-) TimerEvent: {}
+[5.822596] (-) TimerEvent: {}
+[5.922970] (-) TimerEvent: {}
+[6.023319] (-) TimerEvent: {}
+[6.123663] (-) TimerEvent: {}
+[6.224002] (-) TimerEvent: {}
+[6.324588] (-) TimerEvent: {}
+[6.425126] (-) TimerEvent: {}
+[6.525511] (-) TimerEvent: {}
+[6.625855] (-) TimerEvent: {}
+[6.726212] (-) TimerEvent: {}
+[6.826571] (-) TimerEvent: {}
+[6.926922] (-) TimerEvent: {}
+[7.027315] (-) TimerEvent: {}
+[7.127747] (-) TimerEvent: {}
+[7.228096] (-) TimerEvent: {}
+[7.328434] (-) TimerEvent: {}
+[7.428851] (-) TimerEvent: {}
+[7.529314] (-) TimerEvent: {}
+[7.629689] (-) TimerEvent: {}
+[7.730055] (-) TimerEvent: {}
+[7.830461] (-) TimerEvent: {}
+[7.833260] (robot) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX executable trajectory\x1b[0m\n'}
+[7.930600] (-) TimerEvent: {}
+[8.030977] (-) TimerEvent: {}
+[8.083415] (robot) StdoutLine: {'line': b'[ 60%] Built target trajectory\n'}
+[8.131146] (-) TimerEvent: {}
+[8.231635] (-) TimerEvent: {}
+[8.332043] (-) TimerEvent: {}
+[8.432523] (-) TimerEvent: {}
+[8.532997] (-) TimerEvent: {}
+[8.633415] (-) TimerEvent: {}
+[8.733811] (-) TimerEvent: {}
+[8.834150] (-) TimerEvent: {}
+[8.934487] (-) TimerEvent: {}
+[9.034956] (-) TimerEvent: {}
+[9.135516] (-) TimerEvent: {}
+[9.235992] (-) TimerEvent: {}
+[9.336451] (-) TimerEvent: {}
+[9.436791] (-) TimerEvent: {}
+[9.537170] (-) TimerEvent: {}
+[9.637607] (-) TimerEvent: {}
+[9.738101] (-) TimerEvent: {}
+[9.838562] (-) TimerEvent: {}
+[9.939104] (-) TimerEvent: {}
+[10.039630] (-) TimerEvent: {}
+[10.140119] (-) TimerEvent: {}
+[10.240503] (-) TimerEvent: {}
+[10.269756] (robot) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX executable algo_node\x1b[0m\n'}
+[10.340681] (-) TimerEvent: {}
+[10.441131] (-) TimerEvent: {}
+[10.541470] (-) TimerEvent: {}
+[10.600436] (robot) StdoutLine: {'line': b'[ 65%] Built target algo_node\n'}
+[10.641667] (-) TimerEvent: {}
+[10.742473] (-) TimerEvent: {}
+[10.842941] (-) TimerEvent: {}
+[10.931604] (robot) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking CXX executable final\x1b[0m\n'}
+[10.943117] (-) TimerEvent: {}
+[11.043779] (-) TimerEvent: {}
+[11.144179] (-) TimerEvent: {}
+[11.244518] (-) TimerEvent: {}
+[11.287652] (robot) StdoutLine: {'line': b'[ 69%] Built target final\n'}
+[11.344645] (-) TimerEvent: {}
+[11.416110] (robot) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX executable tof_servoing\x1b[0m\n'}
+[11.441981] (robot) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX executable motor_controller\x1b[0m\n'}
+[11.444767] (-) TimerEvent: {}
+[11.545156] (-) TimerEvent: {}
+[11.588716] (robot) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking CXX executable line_servoing_front\x1b[0m\n'}
+[11.645287] (-) TimerEvent: {}
+[11.645513] (robot) StdoutLine: {'line': b'[ 82%] Built target tof_servoing\n'}
+[11.745482] (-) TimerEvent: {}
+[11.835333] (robot) StdoutLine: {'line': b'[ 82%] Built target motor_controller\n'}
+[11.845650] (-) TimerEvent: {}
+[11.946187] (-) TimerEvent: {}
+[11.980156] (robot) StdoutLine: {'line': b'[ 82%] Built target line_servoing_front\n'}
+[12.046382] (-) TimerEvent: {}
+[12.146897] (-) TimerEvent: {}
+[12.178183] (robot) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking CXX executable tof_servoing2\x1b[0m\n'}
+[12.247073] (-) TimerEvent: {}
+[12.347578] (-) TimerEvent: {}
+[12.448058] (-) TimerEvent: {}
+[12.546652] (robot) StdoutLine: {'line': b'[ 86%] Built target tof_servoing2\n'}
+[12.548126] (-) TimerEvent: {}
+[12.609262] (robot) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking CXX executable line_servoing_dual\x1b[0m\n'}
+[12.648321] (-) TimerEvent: {}
+[12.748831] (-) TimerEvent: {}
+[12.849284] (-) TimerEvent: {}
+[12.949768] (-) TimerEvent: {}
+[12.957862] (robot) StdoutLine: {'line': b'[ 91%] Built target line_servoing_dual\n'}
+[13.049946] (-) TimerEvent: {}
+[13.150553] (-) TimerEvent: {}
+[13.251069] (-) TimerEvent: {}
+[13.351568] (-) TimerEvent: {}
+[13.452079] (-) TimerEvent: {}
+[13.552548] (-) TimerEvent: {}
+[13.653018] (-) TimerEvent: {}
+[13.677557] (robot) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking CXX executable challenge_3\x1b[0m\n'}
+[13.753201] (-) TimerEvent: {}
+[13.853712] (-) TimerEvent: {}
+[13.954352] (-) TimerEvent: {}
+[14.054835] (-) TimerEvent: {}
+[14.155267] (-) TimerEvent: {}
+[14.196739] (robot) StdoutLine: {'line': b'[ 95%] Built target challenge_3\n'}
+[14.255521] (-) TimerEvent: {}
+[14.356059] (-) TimerEvent: {}
+[14.456677] (-) TimerEvent: {}
+[14.557110] (-) TimerEvent: {}
+[14.657537] (-) TimerEvent: {}
+[14.757979] (-) TimerEvent: {}
+[14.858403] (-) TimerEvent: {}
+[14.958842] (-) TimerEvent: {}
+[15.059269] (-) TimerEvent: {}
+[15.159737] (-) TimerEvent: {}
+[15.260194] (-) TimerEvent: {}
+[15.360764] (-) TimerEvent: {}
+[15.461255] (-) TimerEvent: {}
+[15.561705] (-) TimerEvent: {}
+[15.662124] (-) TimerEvent: {}
+[15.762627] (-) TimerEvent: {}
+[15.863125] (-) TimerEvent: {}
+[15.963643] (-) TimerEvent: {}
+[16.064050] (-) TimerEvent: {}
+[16.164380] (-) TimerEvent: {}
+[16.213493] (robot) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable object_grasping_node\x1b[0m\n'}
+[16.264551] (-) TimerEvent: {}
+[16.365003] (-) TimerEvent: {}
+[16.465412] (-) TimerEvent: {}
+[16.551660] (robot) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::ObjectGraspingNode()':\n"}
+[16.552031] (robot) StderrLine: {'line': b"object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeC2Ev[_ZN18ObjectGraspingNodeC5Ev]+0x1a9): undefined reference to `LineFollower::LineFollower()'\n"}
+[16.552341] (robot) StderrLine: {'line': b"/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeC2Ev[_ZN18ObjectGraspingNodeC5Ev]+0x828): undefined reference to `LineFollower::init()'\n"}
+[16.552748] (robot) StderrLine: {'line': b"/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeC2Ev[_ZN18ObjectGraspingNodeC5Ev]+0xab5): undefined reference to `LineFollower::~LineFollower()'\n"}
+[16.553495] (robot) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::frontCallback(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)':\n"}
+[16.553678] (robot) StderrLine: {'line': b"object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode13frontCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode13frontCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE]+0x4d): undefined reference to `LineFollower::updateFrontSensor(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)'\n"}
+[16.554131] (robot) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::backCallback(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)':\n"}
+[16.554304] (robot) StderrLine: {'line': b"object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12backCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12backCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE]+0x4d): undefined reference to `LineFollower::updateBackSensor(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)'\n"}
+[16.554726] (robot) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::dcamCallback(std::shared_ptr<std_msgs::msg::Float32MultiArray_<std::allocator<void> > >)':\n"}
+[16.554898] (robot) StderrLine: {'line': b"object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x130): undefined reference to `LineFollower::compute_twist(int)'\n"}
+[16.555209] (robot) StderrLine: {'line': b"/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x378): undefined reference to `LineFollower::isFrontColoredZone()'\n"}
+[16.555686] (robot) StderrLine: {'line': b"/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x3e3): undefined reference to `LineFollower::compute_twist(int)'\n"}
+[16.555978] (robot) StderrLine: {'line': b"/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x52b): undefined reference to `LineFollower::isBackColoredZone()'\n"}
+[16.556429] (robot) StderrLine: {'line': b"/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x588): undefined reference to `LineFollower::compute_twist(int)'\n"}
+[16.565490] (-) TimerEvent: {}
+[16.567185] (robot) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::~ObjectGraspingNode()':\n"}
+[16.567445] (robot) StderrLine: {'line': b"object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeD2Ev[_ZN18ObjectGraspingNodeD5Ev]+0x2c): undefined reference to `LineFollower::~LineFollower()'\n"}
+[16.629704] (robot) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[16.632169] (robot) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/object_grasping_node.dir/build.make:195: object_grasping_node] Error 1\n'}
+[16.632977] (robot) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:311: CMakeFiles/object_grasping_node.dir/all] Error 2\n'}
+[16.633583] (robot) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[16.636368] (robot) CommandEnded: {'returncode': 2}
+[16.645805] (robot) JobEnded: {'identifier': 'robot', 'rc': 2}
+[16.656648] (-) EventReactorShutdown: {}

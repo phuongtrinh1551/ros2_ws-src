@@ -1,0 +1,52 @@
+[  8%] [32mBuilding CXX object CMakeFiles/algo_node.dir/src/algo_node.cpp.o[0m
+[  8%] [32mBuilding CXX object CMakeFiles/trajectory.dir/src/trajectory.cpp.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/line_servoing_dual.cpp.o[0m
+[ 17%] [32mBuilding CXX object CMakeFiles/tof_servoing.dir/src/tof_servoing.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/tof_servoing2.dir/src/tof_servoing2.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/linefollower.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/challenge_3.dir/src/challenge_3.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/motor_controller.dir/src/motor_controller.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/line_servoing_front.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/linefollower.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/final.dir/src/final.cpp.o[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o[0m
+[ 60%] [32m[1mLinking CXX executable trajectory[0m
+[ 60%] Built target trajectory
+[ 65%] [32m[1mLinking CXX executable algo_node[0m
+[ 65%] Built target algo_node
+[ 69%] [32m[1mLinking CXX executable final[0m
+[ 69%] Built target final
+[ 73%] [32m[1mLinking CXX executable tof_servoing[0m
+[ 78%] [32m[1mLinking CXX executable motor_controller[0m
+[ 82%] [32m[1mLinking CXX executable line_servoing_front[0m
+[ 82%] Built target tof_servoing
+[ 82%] Built target motor_controller
+[ 82%] Built target line_servoing_front
+[ 86%] [32m[1mLinking CXX executable tof_servoing2[0m
+[ 86%] Built target tof_servoing2
+[ 91%] [32m[1mLinking CXX executable line_servoing_dual[0m
+[ 91%] Built target line_servoing_dual
+[ 95%] [32m[1mLinking CXX executable challenge_3[0m
+[ 95%] Built target challenge_3
+[100%] [32m[1mLinking CXX executable object_grasping_node[0m
+/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::ObjectGraspingNode()':
+object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeC2Ev[_ZN18ObjectGraspingNodeC5Ev]+0x1a9): undefined reference to `LineFollower::LineFollower()'
+/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeC2Ev[_ZN18ObjectGraspingNodeC5Ev]+0x828): undefined reference to `LineFollower::init()'
+/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeC2Ev[_ZN18ObjectGraspingNodeC5Ev]+0xab5): undefined reference to `LineFollower::~LineFollower()'
+/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::frontCallback(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)':
+object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode13frontCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode13frontCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE]+0x4d): undefined reference to `LineFollower::updateFrontSensor(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)'
+/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::backCallback(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)':
+object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12backCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12backCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE]+0x4d): undefined reference to `LineFollower::updateBackSensor(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)'
+/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::dcamCallback(std::shared_ptr<std_msgs::msg::Float32MultiArray_<std::allocator<void> > >)':
+object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x130): undefined reference to `LineFollower::compute_twist(int)'
+/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x378): undefined reference to `LineFollower::isFrontColoredZone()'
+/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x3e3): undefined reference to `LineFollower::compute_twist(int)'
+/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x52b): undefined reference to `LineFollower::isBackColoredZone()'
+/usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x588): undefined reference to `LineFollower::compute_twist(int)'
+/usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::~ObjectGraspingNode()':
+object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeD2Ev[_ZN18ObjectGraspingNodeD5Ev]+0x2c): undefined reference to `LineFollower::~LineFollower()'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/object_grasping_node.dir/build.make:195: object_grasping_node] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:311: CMakeFiles/object_grasping_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

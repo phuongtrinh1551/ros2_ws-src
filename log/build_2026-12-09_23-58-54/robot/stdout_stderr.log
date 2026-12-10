@@ -1,0 +1,45 @@
+[  8%] Built target challenge_3
+[ 16%] Built target trajectory
+[ 25%] Built target tof_servoing
+[ 33%] Built target motor_controller
+[ 41%] Built target final
+[ 50%] Built target tof_servoing2
+[ 58%] Built target algo_node
+[ 62%] [32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/linefollower.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/linefollower.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/linefollower.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable line_servoing_dual[0m
+[ 79%] [32m[1mLinking CXX executable line_servoing_front[0m
+[ 83%] [32m[1mLinking CXX executable object_grasping_node[0m
+[ 87%] Built target line_servoing_dual
+[ 91%] Built target line_servoing_front
+[100%] Built target object_grasping_node
+-- Install configuration: ""
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/algo_node
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/trajectory
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/motor_controller
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/tof_servoing
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_front
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_front" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_dual
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/line_servoing_dual" to ""
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/object_grasping_node
+-- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/object_grasping_node" to ""
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/tof_servoing2
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/final
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/lib/robot/challenge_3
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/ament_index/resource_index/package_run_dependencies/robot
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/ament_index/resource_index/parent_prefix_path/robot
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/ament_prefix_path.sh
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/path.sh
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/environment/path.dsv
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.bash
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.sh
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.zsh
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/local_setup.dsv
+-- Installing: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/package.dsv
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/ament_index/resource_index/packages/robot
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/cmake/robotConfig.cmake
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/cmake/robotConfig-version.cmake
+-- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/robot/share/robot/package.xml

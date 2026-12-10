@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o"
   "CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o.d"
+  "CMakeFiles/object_grasping_node.dir/src/linefollower.cpp.o"
+  "CMakeFiles/object_grasping_node.dir/src/linefollower.cpp.o.d"
   "CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o"
   "CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o.d"
   "object_grasping_node"

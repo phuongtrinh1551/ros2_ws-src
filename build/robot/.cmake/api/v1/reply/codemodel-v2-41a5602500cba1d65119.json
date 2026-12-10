@@ -1,0 +1,160 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-9f62669861be83c22649.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "robot",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "algo_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-algo_node-17a5d44611530fc0216a.json",
+					"name" : "algo_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "challenge_3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-challenge_3-4db791d89e2801487976.json",
+					"name" : "challenge_3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "final::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-final-eb77915f2fe4cc14aa69.json",
+					"name" : "final",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "line_servoing_dual::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-line_servoing_dual-94be0a1b82fb58f8bd95.json",
+					"name" : "line_servoing_dual",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "line_servoing_front::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-line_servoing_front-be0d2507424f70a021d1.json",
+					"name" : "line_servoing_front",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "motor_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-motor_controller-591faec94a6eb472ab36.json",
+					"name" : "motor_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_grasping_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_grasping_node-184ed0971618d056dbe4.json",
+					"name" : "object_grasping_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_uninstall-d90f6679e923ab33320e.json",
+					"name" : "robot_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tof_servoing::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tof_servoing-ff4ace7ed0f4368e97b8.json",
+					"name" : "tof_servoing",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tof_servoing2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tof_servoing2-399ab918731f1f42e7bc.json",
+					"name" : "tof_servoing2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory-621272b2acb72afb21cc.json",
+					"name" : "trajectory",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-bd55d0f0789663477856.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/phuong-trinh/ros2_ws/src/build/robot",
+		"source" : "/home/phuong-trinh/ros2_ws/src/robot"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

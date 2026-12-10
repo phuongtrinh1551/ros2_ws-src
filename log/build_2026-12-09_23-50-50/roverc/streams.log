@@ -1,0 +1,199 @@
+[0.018s] Invoking command in '/home/phuong-trinh/ros2_ws/src/build/roverc': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/phuong-trinh/ros2_ws/src/build/roverc -- -j18 -l18
+[0.103s] [  2%] Built target roverc__rosidl_generator_type_description
+[0.118s] [  2%] Built target ament_cmake_python_copy_roverc
+[0.130s] [  4%] Built target roverc__cpp
+[0.143s] [ 22%] Built target roverc__rosidl_generator_c
+[0.171s] [ 29%] [32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/roverc/msg/rgb__type_support.cpp.o[0m
+[0.172s] [ 29%] [32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/roverc/msg/detail/wheel_speed__type_support.cpp.o[0m
+[0.173s] [ 29%] [32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/roverc/msg/wheel_speed__type_support.cpp.o[0m
+[0.173s] [ 31%] [32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/roverc/msg/detail/rgb__type_support.cpp.o[0m
+[0.174s] [ 36%] [32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/roverc/msg/detail/dds_fastrtps/rgb__type_support.cpp.o[0m
+[0.174s] [ 36%] [32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/roverc/msg/detail/dds_fastrtps/wheel_speed__type_support.cpp.o[0m
+[0.175s] [ 45%] Built target roverc__rosidl_typesupport_c
+[0.177s] [ 47%] [32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/roverc/msg/detail/rgb__type_support_c.cpp.o[0m
+[0.179s] [ 56%] Built target roverc__rosidl_typesupport_introspection_c
+[0.187s] [ 59%] [32mBuilding CXX object CMakeFiles/roverc__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/roverc/msg/detail/wheel_speed__type_support_c.cpp.o[0m
+[0.575s] running egg_info
+[0.606s] writing roverc.egg-info/PKG-INFO
+[0.606s] writing dependency_links to roverc.egg-info/dependency_links.txt
+[0.606s] writing top-level names to roverc.egg-info/top_level.txt
+[0.677s] [ 61%] [32m[1mLinking CXX shared library libroverc__rosidl_typesupport_introspection_cpp.so[0m
+[0.697s] reading manifest file 'roverc.egg-info/SOURCES.txt'
+[0.698s] writing manifest file 'roverc.egg-info/SOURCES.txt'
+[0.721s] [ 63%] [32m[1mLinking CXX shared library libroverc__rosidl_typesupport_cpp.so[0m
+[0.721s] [ 65%] Built target roverc__rosidl_typesupport_introspection_cpp
+[0.764s] [ 68%] Built target roverc__rosidl_typesupport_cpp
+[0.773s] [ 68%] Built target ament_cmake_python_build_roverc_egg
+[0.843s] [ 70%] [32m[1mLinking CXX shared library libroverc__rosidl_typesupport_fastrtps_cpp.so[0m
+[0.859s] [ 72%] [32m[1mLinking CXX shared library libroverc__rosidl_typesupport_fastrtps_c.so[0m
+[0.926s] [ 75%] Built target roverc__rosidl_typesupport_fastrtps_cpp
+[0.933s] [ 77%] Built target roverc__rosidl_typesupport_fastrtps_c
+[0.963s] [ 77%] Built target roverc
+[1.003s] [ 79%] Built target roverc__py
+[1.038s] [ 81%] [32mBuilding C object CMakeFiles/roverc__rosidl_generator_py.dir/rosidl_generator_py/roverc/msg/_rgb_s.c.o[0m
+[1.040s] [ 84%] [32mBuilding C object CMakeFiles/roverc__rosidl_generator_py.dir/rosidl_generator_py/roverc/msg/_wheel_speed_s.c.o[0m
+[1.167s] [ 86%] [32m[1mLinking C shared library libroverc__rosidl_generator_py.so[0m
+[1.228s] [ 86%] Built target roverc__rosidl_generator_py
+[1.261s] [ 90%] [32mBuilding C object CMakeFiles/roverc_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/roverc/_roverc_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[1.261s] [ 90%] [32mBuilding C object CMakeFiles/roverc_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/roverc/_roverc_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[1.263s] [ 93%] [32mBuilding C object CMakeFiles/roverc_s__rosidl_typesupport_c.dir/rosidl_generator_py/roverc/_roverc_s.ep.rosidl_typesupport_c.c.o[0m
+[1.377s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/roverc/roverc_s__rosidl_typesupport_introspection_c.so[0m
+[1.377s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/roverc/roverc_s__rosidl_typesupport_fastrtps_c.so[0m
+[1.379s] [100%] [32m[1mLinking C shared module rosidl_generator_py/roverc/roverc_s__rosidl_typesupport_c.so[0m
+[1.422s] [100%] Built target roverc_s__rosidl_typesupport_fastrtps_c
+[1.422s] [100%] Built target roverc_s__rosidl_typesupport_c
+[1.422s] [100%] Built target roverc_s__rosidl_typesupport_introspection_c
+[1.440s] Invoked command in '/home/phuong-trinh/ros2_ws/src/build/roverc' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/phuong-trinh/ros2_ws/src/build/roverc -- -j18 -l18
+[1.455s] Invoking command in '/home/phuong-trinh/ros2_ws/src/build/roverc': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/phuong-trinh/ros2_ws/src/build/roverc
+[1.466s] -- Install configuration: ""
+[1.467s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/ament_index/resource_index/rosidl_interfaces/roverc
+[1.467s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/RGB.json
+[1.467s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/WheelSpeed.json
+[1.467s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc
+[1.467s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg
+[1.467s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_generator_c__visibility_control.h
+[1.467s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail
+[1.468s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__struct.h
+[1.468s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__functions.h
+[1.468s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.h
+[1.468s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.h
+[1.468s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.c
+[1.468s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__description.c
+[1.468s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.c
+[1.468s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__functions.h
+[1.468s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__functions.c
+[1.469s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__functions.c
+[1.469s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__description.c
+[1.469s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__struct.h
+[1.469s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rgb.h
+[1.469s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/wheel_speed.h
+[1.469s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/library_path.sh
+[1.469s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/library_path.dsv
+[1.469s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_generator_c.so
+[1.470s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc
+[1.470s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg
+[1.470s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail
+[1.470s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__rosidl_typesupport_fastrtps_c.h
+[1.470s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__rosidl_typesupport_fastrtps_c.h
+[1.470s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.470s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_fastrtps_c.so
+[1.470s] -- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_fastrtps_c.so" to ""
+[1.470s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc
+[1.470s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__rosidl_typesupport_introspection_c.h
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.c
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.c
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__rosidl_typesupport_introspection_c.h
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_introspection_c.so
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_c.so
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg
+[1.471s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__builder.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__traits.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__struct.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__traits.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__builder.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__struct.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/wheel_speed.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rgb.hpp
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc
+[1.472s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__rosidl_typesupport_fastrtps_cpp.hpp
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/dds_fastrtps
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__rosidl_typesupport_fastrtps_cpp.hpp
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.473s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_fastrtps_cpp.so
+[1.473s] -- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_fastrtps_cpp.so" to ""
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__type_support.cpp
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__rosidl_typesupport_introspection_cpp.hpp
+[1.473s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/wheel_speed__rosidl_typesupport_introspection_cpp.hpp
+[1.474s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/include/roverc/roverc/msg/detail/rgb__type_support.cpp
+[1.474s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_introspection_cpp.so
+[1.474s] -- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_introspection_cpp.so" to ""
+[1.474s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_cpp.so
+[1.474s] -- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_typesupport_cpp.so" to ""
+[1.474s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/pythonpath.sh
+[1.474s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/pythonpath.dsv
+[1.474s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info
+[1.474s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info/top_level.txt
+[1.474s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.474s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.474s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc-0.0.0-py3.12.egg-info/PKG-INFO
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc
+[1.475s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_fastrtps_c.so
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/_roverc_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/__init__.py
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/_wheel_speed.py
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/_rgb.py
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/_wheel_speed_s.c
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg/_rgb_s.c
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/__init__.py
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/_roverc_s.ep.rosidl_typesupport_c.c
+[1.475s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/_roverc_s.ep.rosidl_typesupport_introspection_c.c
+[1.475s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_introspection_c.so
+[1.475s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_c.so
+[1.527s] Listing '/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc'...
+[1.528s] Listing '/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/msg'...
+[1.534s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_fastrtps_c.so
+[1.534s] -- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_fastrtps_c.so" to ""
+[1.535s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_introspection_c.so
+[1.535s] -- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_introspection_c.so" to ""
+[1.536s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_c.so
+[1.536s] -- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages/roverc/roverc_s__rosidl_typesupport_c.so" to ""
+[1.536s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_generator_py.so
+[1.536s] -- Set non-toolchain portion of runtime path of "/home/phuong-trinh/ros2_ws/src/install/roverc/lib/libroverc__rosidl_generator_py.so" to ""
+[1.537s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/RGB.idl
+[1.537s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/WheelSpeed.idl
+[1.537s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/RGB.msg
+[1.537s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/msg/WheelSpeed.msg
+[1.537s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/ament_index/resource_index/package_run_dependencies/roverc
+[1.538s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/ament_index/resource_index/parent_prefix_path/roverc
+[1.538s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/ament_prefix_path.sh
+[1.538s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/ament_prefix_path.dsv
+[1.538s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/path.sh
+[1.538s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/environment/path.dsv
+[1.538s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/local_setup.bash
+[1.539s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/local_setup.sh
+[1.539s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/local_setup.zsh
+[1.539s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/local_setup.dsv
+[1.539s] -- Installing: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/package.dsv
+[1.539s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/ament_index/resource_index/packages/roverc
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_cExport.cmake
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_cExport-noconfig.cmake
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_typesupport_fastrtps_cExport.cmake
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_introspection_cExport.cmake
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_cExport.cmake
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_cExport-noconfig.cmake
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_cppExport.cmake
+[1.540s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_introspection_cppExport.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_cppExport.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/roverc__rosidl_typesupport_cppExport-noconfig.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_pyExport.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/export_roverc__rosidl_generator_pyExport-noconfig.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rosidl_cmake-extras.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/ament_cmake_export_libraries-extras.cmake
+[1.541s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/ament_cmake_export_targets-extras.cmake
+[1.542s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.542s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.542s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.542s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rovercConfig.cmake
+[1.542s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/cmake/rovercConfig-version.cmake
+[1.542s] -- Up-to-date: /home/phuong-trinh/ros2_ws/src/install/roverc/share/roverc/package.xml
+[1.545s] Invoked command in '/home/phuong-trinh/ros2_ws/src/build/roverc' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/phuong-trinh/ros2_ws/src/build/roverc

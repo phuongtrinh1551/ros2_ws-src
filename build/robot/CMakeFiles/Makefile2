@@ -205,7 +205,7 @@ CMakeFiles/motor_controller.dir/clean:
 CMakeFiles/trajectory.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/trajectory.dir/build.make CMakeFiles/trajectory.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/trajectory.dir/build.make CMakeFiles/trajectory.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles --progress-num=22,23 "Built target trajectory"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles --progress-num=23,24 "Built target trajectory"
 .PHONY : CMakeFiles/trajectory.dir/all
 
 # Build rule for subdir invocation for target.
@@ -231,7 +231,7 @@ CMakeFiles/trajectory.dir/clean:
 CMakeFiles/tof_servoing.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tof_servoing.dir/build.make CMakeFiles/tof_servoing.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tof_servoing.dir/build.make CMakeFiles/tof_servoing.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles --progress-num=18,19 "Built target tof_servoing"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles --progress-num=19,20 "Built target tof_servoing"
 .PHONY : CMakeFiles/tof_servoing.dir/all
 
 # Build rule for subdir invocation for target.
@@ -309,12 +309,12 @@ CMakeFiles/line_servoing_dual.dir/clean:
 CMakeFiles/object_grasping_node.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_grasping_node.dir/build.make CMakeFiles/object_grasping_node.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_grasping_node.dir/build.make CMakeFiles/object_grasping_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles --progress-num=15,16,17 "Built target object_grasping_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles --progress-num=15,16,17,18 "Built target object_grasping_node"
 .PHONY : CMakeFiles/object_grasping_node.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/object_grasping_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/object_grasping_node.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles 0
 .PHONY : CMakeFiles/object_grasping_node.dir/rule
@@ -335,7 +335,7 @@ CMakeFiles/object_grasping_node.dir/clean:
 CMakeFiles/tof_servoing2.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tof_servoing2.dir/build.make CMakeFiles/tof_servoing2.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/tof_servoing2.dir/build.make CMakeFiles/tof_servoing2.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles --progress-num=20,21 "Built target tof_servoing2"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/phuong-trinh/ros2_ws/src/build/robot/CMakeFiles --progress-num=21,22 "Built target tof_servoing2"
 .PHONY : CMakeFiles/tof_servoing2.dir/all
 
 # Build rule for subdir invocation for target.

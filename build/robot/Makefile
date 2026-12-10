@@ -478,6 +478,7 @@ src/linefollower.o: src/linefollower.cpp.o
 src/linefollower.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/line_servoing_front.dir/build.make CMakeFiles/line_servoing_front.dir/src/linefollower.cpp.o
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/line_servoing_dual.dir/build.make CMakeFiles/line_servoing_dual.dir/src/linefollower.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_grasping_node.dir/build.make CMakeFiles/object_grasping_node.dir/src/linefollower.cpp.o
 .PHONY : src/linefollower.cpp.o
 
 src/linefollower.i: src/linefollower.cpp.i
@@ -487,6 +488,7 @@ src/linefollower.i: src/linefollower.cpp.i
 src/linefollower.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/line_servoing_front.dir/build.make CMakeFiles/line_servoing_front.dir/src/linefollower.cpp.i
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/line_servoing_dual.dir/build.make CMakeFiles/line_servoing_dual.dir/src/linefollower.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_grasping_node.dir/build.make CMakeFiles/object_grasping_node.dir/src/linefollower.cpp.i
 .PHONY : src/linefollower.cpp.i
 
 src/linefollower.s: src/linefollower.cpp.s
@@ -496,6 +498,7 @@ src/linefollower.s: src/linefollower.cpp.s
 src/linefollower.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/line_servoing_front.dir/build.make CMakeFiles/line_servoing_front.dir/src/linefollower.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/line_servoing_dual.dir/build.make CMakeFiles/line_servoing_dual.dir/src/linefollower.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/object_grasping_node.dir/build.make CMakeFiles/object_grasping_node.dir/src/linefollower.cpp.s
 .PHONY : src/linefollower.cpp.s
 
 src/motor_controller.o: src/motor_controller.cpp.o

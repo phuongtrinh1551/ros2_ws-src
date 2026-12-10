@@ -700,9 +700,15 @@ CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/multi_array_dimension__traits.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/u_int16_multi_array__type_support.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/float32_multi_array.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32_multi_array__struct.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32_multi_array__builder.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32_multi_array__traits.hpp \
+ /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/float32_multi_array__type_support.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/u_int8.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/u_int8__struct.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/u_int8__builder.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/u_int8__traits.hpp \
  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/u_int8__type_support.hpp \
- /home/phuong-trinh/ros2_ws/src/robot/src/../include/robot/grasper.hpp
+ /home/phuong-trinh/ros2_ws/src/robot/src/../include/robot/grasper.hpp \
+ /home/phuong-trinh/ros2_ws/src/robot/src/../include/robot/linefollower.hpp

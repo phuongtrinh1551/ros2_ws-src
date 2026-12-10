@@ -1,0 +1,54 @@
+[0.014s] Invoking command in '/home/phuong-trinh/ros2_ws/src/build/robot': AMENT_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/phuong-trinh/ros2_ws/src/build/robot -- -j18 -l18
+[0.095s] [  8%] [32mBuilding CXX object CMakeFiles/algo_node.dir/src/algo_node.cpp.o[0m
+[0.095s] [  8%] [32mBuilding CXX object CMakeFiles/trajectory.dir/src/trajectory.cpp.o[0m
+[0.098s] [ 13%] [32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/line_servoing_dual.cpp.o[0m
+[0.098s] [ 17%] [32mBuilding CXX object CMakeFiles/tof_servoing.dir/src/tof_servoing.cpp.o[0m
+[0.099s] [ 26%] [32mBuilding CXX object CMakeFiles/tof_servoing2.dir/src/tof_servoing2.cpp.o[0m
+[0.099s] [ 26%] [32mBuilding CXX object CMakeFiles/line_servoing_dual.dir/src/linefollower.cpp.o[0m
+[0.099s] [ 30%] [32mBuilding CXX object CMakeFiles/challenge_3.dir/src/challenge_3.cpp.o[0m
+[0.102s] [ 34%] [32mBuilding CXX object CMakeFiles/motor_controller.dir/src/motor_controller.cpp.o[0m
+[0.104s] [ 39%] [32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/line_servoing_front.cpp.o[0m
+[0.104s] [ 43%] [32mBuilding CXX object CMakeFiles/line_servoing_front.dir/src/linefollower.cpp.o[0m
+[0.105s] [ 47%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o[0m
+[0.108s] [ 52%] [32mBuilding CXX object CMakeFiles/final.dir/src/final.cpp.o[0m
+[0.126s] [ 56%] [32mBuilding CXX object CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o[0m
+[6.264s] [ 60%] [32m[1mLinking CXX executable trajectory[0m
+[6.514s] [ 60%] Built target trajectory
+[8.700s] [ 65%] [32m[1mLinking CXX executable algo_node[0m
+[9.031s] [ 65%] Built target algo_node
+[9.362s] [ 69%] [32m[1mLinking CXX executable final[0m
+[9.718s] [ 69%] Built target final
+[9.847s] [ 73%] [32m[1mLinking CXX executable tof_servoing[0m
+[9.873s] [ 78%] [32m[1mLinking CXX executable motor_controller[0m
+[10.019s] [ 82%] [32m[1mLinking CXX executable line_servoing_front[0m
+[10.076s] [ 82%] Built target tof_servoing
+[10.266s] [ 82%] Built target motor_controller
+[10.411s] [ 82%] Built target line_servoing_front
+[10.609s] [ 86%] [32m[1mLinking CXX executable tof_servoing2[0m
+[10.977s] [ 86%] Built target tof_servoing2
+[11.040s] [ 91%] [32m[1mLinking CXX executable line_servoing_dual[0m
+[11.388s] [ 91%] Built target line_servoing_dual
+[12.108s] [ 95%] [32m[1mLinking CXX executable challenge_3[0m
+[12.627s] [ 95%] Built target challenge_3
+[14.644s] [100%] [32m[1mLinking CXX executable object_grasping_node[0m
+[14.982s] /usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::ObjectGraspingNode()':
+[14.982s] object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeC2Ev[_ZN18ObjectGraspingNodeC5Ev]+0x1a9): undefined reference to `LineFollower::LineFollower()'
+[14.983s] /usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeC2Ev[_ZN18ObjectGraspingNodeC5Ev]+0x828): undefined reference to `LineFollower::init()'
+[14.983s] /usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeC2Ev[_ZN18ObjectGraspingNodeC5Ev]+0xab5): undefined reference to `LineFollower::~LineFollower()'
+[14.984s] /usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::frontCallback(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)':
+[14.984s] object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode13frontCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode13frontCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE]+0x4d): undefined reference to `LineFollower::updateFrontSensor(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)'
+[14.985s] /usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::backCallback(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)':
+[14.985s] object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12backCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12backCallbackESt10shared_ptrIN8std_msgs3msg17UInt16MultiArray_ISaIvEEEE]+0x4d): undefined reference to `LineFollower::updateBackSensor(std::shared_ptr<std_msgs::msg::UInt16MultiArray_<std::allocator<void> > >)'
+[14.985s] /usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::dcamCallback(std::shared_ptr<std_msgs::msg::Float32MultiArray_<std::allocator<void> > >)':
+[14.985s] object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x130): undefined reference to `LineFollower::compute_twist(int)'
+[14.986s] /usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x378): undefined reference to `LineFollower::isFrontColoredZone()'
+[14.986s] /usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x3e3): undefined reference to `LineFollower::compute_twist(int)'
+[14.986s] /usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x52b): undefined reference to `LineFollower::isBackColoredZone()'
+[14.987s] /usr/bin/ld: object_grasping_node.cpp:(.text._ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE[_ZN18ObjectGraspingNode12dcamCallbackESt10shared_ptrIN8std_msgs3msg18Float32MultiArray_ISaIvEEEE]+0x588): undefined reference to `LineFollower::compute_twist(int)'
+[14.998s] /usr/bin/ld: CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o: in function `ObjectGraspingNode::~ObjectGraspingNode()':
+[14.998s] object_grasping_node.cpp:(.text._ZN18ObjectGraspingNodeD2Ev[_ZN18ObjectGraspingNodeD5Ev]+0x2c): undefined reference to `LineFollower::~LineFollower()'
+[15.060s] collect2: error: ld returned 1 exit status
+[15.063s] gmake[2]: *** [CMakeFiles/object_grasping_node.dir/build.make:195: object_grasping_node] Error 1
+[15.063s] gmake[1]: *** [CMakeFiles/Makefile2:311: CMakeFiles/object_grasping_node.dir/all] Error 2
+[15.064s] gmake: *** [Makefile:146: all] Error 2
+[15.067s] Invoked command in '/home/phuong-trinh/ros2_ws/src/build/robot' returned '2': AMENT_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc:/home/phuong-trinh/ros2_ws/install/robot:/home/phuong-trinh/ros2_ws/install/roverc:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/phuong-trinh/ros2_ws/install/roverc_client:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/phuong-trinh/ros2_ws/src/install/roverc/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/phuong-trinh/ros2_ws/src/build/robot -- -j18 -l18

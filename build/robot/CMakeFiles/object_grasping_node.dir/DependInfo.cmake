@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/phuong-trinh/ros2_ws/src/robot/src/grasper.cpp" "CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o" "gcc" "CMakeFiles/object_grasping_node.dir/src/grasper.cpp.o.d"
+  "/home/phuong-trinh/ros2_ws/src/robot/src/linefollower.cpp" "CMakeFiles/object_grasping_node.dir/src/linefollower.cpp.o" "gcc" "CMakeFiles/object_grasping_node.dir/src/linefollower.cpp.o.d"
   "/home/phuong-trinh/ros2_ws/src/robot/src/object_grasping_node.cpp" "CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o" "gcc" "CMakeFiles/object_grasping_node.dir/src/object_grasping_node.cpp.o.d"
   )
 
